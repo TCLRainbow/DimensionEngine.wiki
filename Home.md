@@ -1,3 +1,3 @@
 Welcome to the DimensionEngine wiki!
 
-* [Game Engine requirements](engreq/sysreq.md)
+* [Game Engine requirements](https://github.com/TCLRainbow/DimensionEngine/wiki/sysreq)

@@ -1,5 +1,5 @@
 # Game Engine Requirements
-[Optimization Approach](approach.md)
+[Optimization Approach](https://github.com/TCLRainbow/DimensionEngine/wiki/approach)
 
 ## Client
 Recommended:
