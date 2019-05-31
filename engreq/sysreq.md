@@ -4,9 +4,10 @@
 ## Client
 Recommended:
 * CPU
-  * Microarchitecture: Skylake/Zen-based or newer (2015+)
+  * Microarchitecture: Skylake/Zen or newer (2015+)
 
 Minimum:
 * CPU
-  * Microarchitecture: Core2/Barcelona (CPU from 2006+)
+  * Instructions: SSE4.2, AVX, AES, SAHF, CMPXCHG16B (CX16)
+  * Microarchitecture: Sandy Bridge/Bulldozer (2011+)
 ## Server

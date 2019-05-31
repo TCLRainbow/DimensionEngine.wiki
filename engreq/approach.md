@@ -10,4 +10,12 @@ The compiled chart can be found on [Google Sheet](https://docs.google.com/spread
 * Recommended  
   The most popular microarchitecture.
 * Minimum  
-  Pick the oldest microarchitecture within 75% by all the manufacturers, and select the one with highest share.
+  Pick the oldest microarchitecture from each manufacturer **that supports our extended instructions requirement**, and select the one with highest share.
+## Extended Instructions
+The engine will be compiled with these instructions.
+
+We gather additional instructions supported by CPUs from Steam Hardware Survey. There is no `recommended` section for this because software can't be executed if the CPU doesn't support instructions required.  
+Vendor-specific instructions are excluded.
+
+* Minimum  
+  Instructions that has 75% share from the survey.
